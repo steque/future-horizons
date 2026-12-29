@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>具身智能是什么，为什么值得关注 | 未来视界 Future Horizons</title>
+<meta name="description" content="当 AI 不再只处理文字和图片，而是拥有身体、在真实世界中感知与行动，它面对的问题会完全不同。">
+<link rel="canonical" href="https://steque.github.io/future-horizons/articles/embodied-ai-explained.html">
+
+<meta name="theme-color" content="#142638">
+<link rel="icon" type="image/svg+xml" href="../assets/svg/favicon.svg">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="未来视界 Future Horizons">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="具身智能是什么，为什么值得关注 | 未来视界 Future Horizons">
+<meta property="og:description" content="当 AI 不再只处理文字和图片，而是拥有身体、在真实世界中感知与行动，它面对的问题会完全不同。">
+<meta property="og:url" content="https://steque.github.io/future-horizons/articles/embodied-ai-explained.html">
+<meta property="og:image" content="https://steque.github.io/future-horizons/assets/images/humanoid-robot.webp">
+<meta property="og:image:alt" content="汽车工厂中的人形机器人，正在与产线设备协同作业">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="具身智能是什么，为什么值得关注 | 未来视界 Future Horizons">
+<meta name="twitter:description" content="当 AI 不再只处理文字和图片，而是拥有身体、在真实世界中感知与行动，它面对的问题会完全不同。">
+<meta name="twitter:image" content="https://steque.github.io/future-horizons/assets/images/humanoid-robot.webp">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"具身智能是什么，为什么值得关注","description":"当 AI 不再只处理文字和图片，而是拥有身体、在真实世界中感知与行动，它面对的问题会完全不同。","image":["https://steque.github.io/future-horizons/assets/images/humanoid-robot.webp"],"datePublished":"2026-03-11","dateModified":"2026-12-12","inLanguage":"zh-CN","articleSection":"机器人与自动化","keywords":"具身智能,机器人,AI 基础概念,仿真","author":{"@type":"Organization","name":"未来视界编辑部","url":"https://steque.github.io/future-horizons/about/index.html"},"publisher":{"@type":"Organization","name":"未来视界 Future Horizons","logo":{"@type":"ImageObject","url":"https://steque.github.io/future-horizons/assets/svg/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://steque.github.io/future-horizons/articles/embodied-ai-explained.html"}}</script>
+</head>
+<body class="page-article accent-teal">
+<a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header" id="site-header">
+    <div class="header-top">
+      <div class="container header-top__inner">
+        <a class="brand" href="../index.html" aria-label="未来视界 Future Horizons 首页">
+    <span class="brand__mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" width="40" height="40"><rect width="44" height="44" rx="10" fill="#142638"/><circle cx="22" cy="27" r="9" fill="#D98B56"/><path d="M5 28h34v7H5z" fill="#142638"/><path d="M9 27h26" stroke="#F7F8F6" stroke-width="2.4" stroke-linecap="round"/><path d="M13 20c2.5-4 5.5-6 9-6s6.5 2 9 6" fill="none" stroke="#3F83A8" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand__text"><span class="brand__zh">未来视界</span><span class="brand__en">FUTURE HORIZONS</span></span>
+  </a>
+        <p class="header-tagline">看见变化，理解未来，发现新机会。<span>Understand Change. Explore Tomorrow.</span></p>
+        <div class="header-actions">
+          <button class="icon-btn" type="button" data-search-open aria-label="搜索全站文章" title="搜索（快捷键 /）"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
+          <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="header-nav">
+      <div class="container header-nav__inner">
+        <nav class="nav" id="site-nav" aria-label="主导航">
+          <div class="nav__head">
+            <span>栏目导航</span>
+            <button class="icon-btn" type="button" data-nav-close aria-label="关闭导航菜单"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+          <div class="nav__links"><a class="nav__link" href="../index.html">首页</a><a class="nav__link" href="../artificial-intelligence/index.html">AI 革命</a><a class="nav__link is-active" href="../robotics-automation/index.html" aria-current="page">机器人</a><a class="nav__link" href="../biotechnology-health/index.html">生物科技</a><a class="nav__link" href="../energy-climate-materials/index.html">能源与气候</a><a class="nav__link" href="../space-mobility/index.html">空间与交通</a><a class="nav__link" href="../industry-transformation/index.html">产业变迁</a><a class="nav__link" href="../future-work-education/index.html">未来工作</a><a class="nav__link" href="../future-society/index.html">未来社会</a><a class="nav__link" href="../future-opportunities/index.html">未来机会</a></div>
+          <div class="nav__extra">
+            <p class="nav__extra-title">探索</p>
+            <a href="../trends/index.html">趋势专题</a><a href="../articles/index.html">全部文章</a><a href="../research/index.html">研究资料</a><a href="../toolkit/index.html">未来工具箱</a><a href="../about/index.html">关于本站</a>
+          </div>
+        </nav>
+        <div class="nav-scrim" data-nav-close hidden></div>
+        <div class="util" aria-label="快捷入口">
+          <span class="util__label">探索</span><a class="util__link" href="../trends/index.html">趋势专题</a><a class="util__link" href="../articles/index.html">全部文章</a><a class="util__link" href="../research/index.html">研究资料</a><a class="util__link" href="../toolkit/index.html">未来工具箱</a><a class="util__link" href="../about/index.html">关于本站</a>
+        </div>
+      </div>
+    </div>
+  </header>
+<main id="main" tabindex="-1">
+<div class="progress-bar" aria-hidden="true"><span data-progress></span></div>
+  <article class="article" itemscope itemtype="https://schema.org/Article">
+    <header class="article-head">
+      <div class="container article-head__inner">
+        <nav class="breadcrumbs" aria-label="面包屑导航"><ol><li><a href="../index.html">首页</a></li><li><a href="../robotics-automation/index.html">机器人</a></li><li aria-current="page">具身智能是什么，为什么值得关注</li></ol></nav>
+        <p class="kicker kicker--accent">机器人与自动化 · 方法指南</p>
+        <h1 class="article-head__title">具身智能是什么，为什么值得关注</h1>
+        <p class="article-head__dek">当 AI 不再只处理文字和图片，而是拥有身体、在真实世界中感知与行动，它面对的问题会完全不同。</p>
+        <div class="article-meta">
+          <span class="article-meta__author">未来视界编辑部</span>
+          <span>发布于 <time datetime="2026-03-11">2026 年 3 月 11 日</time></span>
+          <span>更新于 <time datetime="2026-12-12">2026 年 12 月 12 日</time></span>
+          <span class="article-meta__time"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg> 约 5 分钟阅读</span>
+        </div>
+      </div>
+    </header>
+    <figure class="article-hero">
+      <div class="container">
+        <img src="../assets/images/humanoid-robot.webp" alt="汽车工厂中的人形机器人，正在与产线设备协同作业" width="1600" height="1000"  fetchpriority="high" decoding="async">
+        <figcaption>汽车工厂中的人形机器人，正在与产线设备协同作业。图片：Hyundai Motor Group / Pexels（人形机器人与具身智能文章配图）</figcaption>
+      </div>
+    </figure>
+    <div class="container article-layout">
+      <aside class="toc" aria-label="文章目录">
+      <p class="toc__title">本文目录</p>
+      <nav>
+        <ol>
+          <li><a href="#keypoints">核心要点</a></li>
+          <li><a href="#sec-1">一、一个简单的定义</a></li><li><a href="#sec-2">二、为什么它比聊天机器人更难</a></li><li><a href="#sec-3">三、技术路线的分歧</a></li><li><a href="#sec-4">四、已经与尚未</a></li><li><a href="#sec-5">五、为什么普通人值得关注</a></li><li><a href="#sec-6">六、保持耐心与区分信号</a></li>
+          <li><a href="#scenarios">未来情景</a></li>
+          <li><a href="#signals">值得关注的信号</a></li>
+          <li><a href="#actions">普通人的行动建议</a></li>
+          <li><a href="#trend-file">趋势档案</a></li>
+          <li><a href="#refs">参考资料</a></li>
+        </ol>
+      </nav>
+      <div class="toc__tools">
+        <button class="toc__btn" type="button" data-copy-link>复制本文链接</button>
+      </div>
+    </aside>
+      <div class="article-main">
+        <section class="keypoints" id="keypoints" aria-labelledby="keypoints-title">
+          <h2 id="keypoints-title">核心要点</h2>
+          <ul><li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>具身智能指有物理身体、能在真实环境中感知—决策—行动的智能系统，机器人是主要载体。</span></li><li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>它比纯软件 AI 多了“物理交互”这一环：力、摩擦、延迟和不可逆结果使试错成本更高。</span></li><li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>关键难题是数据：互联网文本无法提供操作技能，真实世界数据采集昂贵，仿真与现实存在差距。</span></li></ul>
+        </section>
+        <section class="article-sec" aria-labelledby="sec-1">
+        <h2 id="sec-1">一、一个简单的定义</h2>
+        <p>具身智能（Embodied AI）可以理解为“拥有身体的人工智能”。它不只是识别图像或生成文字，而是通过传感器感知环境，做出决策并驱动身体去影响环境，再根据反馈调整行为。自动驾驶汽车、仓库机器人、机械臂和人形机器人，都可以看作具身智能的不同形态。</p><p>这个领域并不是新概念，机器人学几十年来都在研究感知与行动。真正的新变化是，大模型和端到端学习方法开始被引入：机器人不再完全依赖人工编写的规则和专门算法，而是可以从数据中学习如何抓取、移动和完成任务。</p>
+        
+      </section><section class="article-sec" aria-labelledby="sec-2">
+        <h2 id="sec-2">二、为什么它比聊天机器人更难</h2>
+        <p>软件 AI 的错误往往可以撤销：重新生成一段文字、刷新一次回答。物理世界的行动则常常不可逆：杯子摔碎了、人受伤了、产线停了。这意味着具身系统对可靠性和安全的要求高得多。</p><p>此外，物理世界的数据极其昂贵。互联网上有海量文本和图片，却没有“如何叠一件衬衫”的通用操作数据。机器人需要在真实或仿真环境中反复尝试，而每次尝试都耗费时间和设备。世界模型、仿真训练和遥操作数据采集，正是围绕这一难题展开的探索。</p>
+        <ul class="article-list"><li>感知：视觉、深度、力觉、触觉与本体状态</li><li>理解与规划：把自然语言目标转成可执行步骤</li><li>控制与执行：运动控制、抓取与操作策略</li><li>学习：仿真训练、人类示范与真实数据反馈</li></ul>
+      </section><section class="article-sec" aria-labelledby="sec-3">
+        <h2 id="sec-3">三、技术路线的分歧</h2>
+        <p>目前存在几种不同的技术路线。一种强调模块化：把感知、规划、控制分成独立模块，各自优化。另一种强调端到端：用一个大的神经网络直接从传感器输入映射到动作输出，希望像大语言模型一样通过规模获得泛化能力。</p><p>两条路线各有道理。模块化系统可靠性更易分析、便于调试，但难以应对开放环境；端到端系统有更好的泛化潜力，但需要大量数据和算力，且可解释性较弱。目前行业内更多是混合方案：用大模型负责高层理解与任务规划，用专用控制器负责底层精确执行。</p>
+        
+      </section><section class="article-sec" aria-labelledby="sec-4">
+        <h2 id="sec-4">四、已经与尚未</h2>
+        <p>在受控场景中，具身智能已经相当成熟：工厂机械臂的视觉抓取、仓库移动机器人的导航、自动驾驶在限定区域的测试运营。近年来的研究进展主要集中在“开放指令理解”和“跨物体泛化”：面对没见过的新任务或新物体，机器人能否做出合理尝试。</p><p>尚未解决的是长期可靠性与通用性。实验室中的成功率数字往往基于有限次试验，真实环境中的光照变化、物体形变、设备磨损都会带来新问题。从“能完成任务”到“值得信赖地完成任务”，还需要在数据、评测、安全和工程化上持续投入。</p>
+        
+      </section><section class="article-sec" aria-labelledby="sec-5">
+        <h2 id="sec-5">五、为什么普通人值得关注</h2>
+        <p>具身智能是把数字技术带入物理世界的关键环节。如果取得实质进展，它会影响制造、物流、农业、建筑、护理等行业，也会改变“哪些工作必须由人完成”的判断。即使进展慢于预期，相关技术（传感器、控制、仿真、零部件）也会持续外溢到其他产业。</p><p>对个人而言，可以把它作为理解机器人产业的一个框架：看到一台机器人时，分别问它的感知、决策、执行和学习部分各处于什么水平，就会比单纯比较“像不像人”更能判断真实能力。</p>
+        
+      </section><section class="article-sec" aria-labelledby="sec-6">
+        <h2 id="sec-6">六、保持耐心与区分信号</h2>
+        <p>具身智能目前处于研究快速推进、商业化逐步验证的阶段。媒体容易放大最吸引眼球的演示，而忽略背后的失败率与成本。值得关注的信号包括：公开数据集与评测基准的进展、机器人在非结构化环境中的长期运行报告，以及企业在真实业务中复购的数据。</p>
+        
+      </section>
+        <section class="horizon" id="scenarios" aria-labelledby="scenarios-title">
+      <h2 id="scenarios-title">未来情景：按时间范围推演</h2>
+      <p class="horizon__note">以下时间范围只是分析框架，用于组织不确定性，不代表相关变化一定会在此期限内发生。</p>
+      <div class="horizon__grid">
+        <article class="horizon-card horizon-card--1">
+          <h3>未来 1–3 年</h3>
+          <p>大模型驱动的任务规划与视觉操作在受控场景普及，开放环境仍是研究重点。</p>
+        </article><article class="horizon-card horizon-card--2">
+          <h3>未来 3–5 年</h3>
+          <p>部分通用操作能力进入商业试点，仿真与真实数据结合的训练范式逐渐成熟。</p>
+        </article><article class="horizon-card horizon-card--3">
+          <h3>未来 5–10 年</h3>
+          <p>若数据与可靠性问题取得突破，具身智能可能像今天的软件自动化一样渗透多个行业；否则仍将高度依赖场景定制。</p>
+        </article>
+      </div>
+    </section>
+        <section class="signal-box" id="signals" aria-labelledby="signals-title">
+      <h2 id="signals-title">值得关注的信号</h2>
+      <ul><li>具身智能公开评测基准中的成功率与泛化测试结果</li><li>真实场景长期运行（而非短时演示）的公开报告</li><li>遥操作数据采集与仿真平台的成本变化</li></ul>
+    </section>
+        <section class="action-box" id="actions" aria-labelledby="actions-title">
+      <h2 id="actions-title">普通人的行动建议</h2>
+      <ul><li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>用“感知—决策—执行—学习”框架分析你看到的机器人产品</span></li><li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>关注机器人可靠性、成本与维护数据，而不是只看演示视频</span></li><li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg><span>对工程、软件、控制、数据标注等交叉岗位保持关注</span></li></ul>
+    </section>
+        <aside class="trend-file" id="trend-file" aria-labelledby="trend-file-title">
+      <h2 id="trend-file-title">趋势档案</h2>
+      <dl>
+        <div><dt>首次观察</dt><dd>2026-03-11</dd></div>
+        <div><dt>最近更新</dt><dd>2026-12-12</dd></div>
+        <div><dt>证据状态</dt><dd>早期技术信号 + 快速研究进展</dd></div>
+        <div><dt>可信度说明</dt><dd>中等：研究进展活跃，但通用具身智能的时间表高度不确定</dd></div>
+        <div><dt>主要不确定因素</dt><dd>数据获取成本、仿真到现实的迁移效果、通用策略的泛化能力</dd></div>
+        <div><dt>关注信号</dt><dd>具身智能公开评测基准中的成功率与泛化测试结果；真实场景长期运行（而非短时演示）的公开报告；遥操作数据采集与仿真平台的成本变化。</dd></div>
+      </dl>
+      <p class="trend-file__note">趋势档案用于记录证据状态与不确定性，会随新信息更新。本主题属于趋势专题「<a href="../trends/humanoid-robots.html">人形机器人</a>」。</p>
+    </aside>
+        <section class="refs" id="refs" aria-labelledby="refs-title">
+      <h2 id="refs-title">参考资料与延伸阅读</h2>
+      <ol>
+        <li><a href="https://spectrum.ieee.org/robotics" target="_blank" rel="noopener noreferrer">IEEE Spectrum Robotics</a><span>IEEE Spectrum</span></li><li><a href="https://arxiv.org/list/cs.RO/recent" target="_blank" rel="noopener noreferrer">arXiv Robotics</a><span>arXiv</span></li><li><a href="https://hai.stanford.edu/ai-index" target="_blank" rel="noopener noreferrer">Stanford AI Index</a><span>Stanford HAI</span></li>
+      </ol>
+      <p class="refs__note">外部链接指向机构或出版方页面，内容可能更新或调整。文中数字与事实以发布时公开资料为准，趋势判断属于分析性观点。</p>
+    </section>
+        <div class="article-tags">
+          <span class="article-tags__label">标签：</span><a class="tag " href="../articles/index.html?tag=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD">具身智能</a><a class="tag " href="../articles/index.html?tag=%E6%9C%BA%E5%99%A8%E4%BA%BA">机器人</a><a class="tag " href="../articles/index.html?tag=AI%20%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5">AI 基础概念</a><a class="tag " href="../articles/index.html?tag=%E4%BB%BF%E7%9C%9F">仿真</a>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <nav class="prevnext" aria-label="上一篇与下一篇">
+      <a class="prevnext__item prevnext__item--prev" href="humanoid-robots-home-distance.html"><span>上一篇</span><strong>人形机器人距离普通家庭还有多远</strong></a>
+      <a class="prevnext__item prevnext__item--next" href="automation-manufacturing-logistics.html"><span>下一篇</span><strong>自动化如何改变制造业和物流行业</strong></a>
+    </nav>
+    </div>
+  </article>
+  <section class="related-section" aria-labelledby="related-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__main"><div><h2 class="section-head__title" id="related-title">相关文章推荐</h2><p class="section-head__desc">按栏目、主题与标签匹配，帮助你继续深入。</p></div></div>
+        </div>
+        <div class="grid-3"><article class="card">
+    <a class="card__media" href="../articles/humanoid-robots-home-distance.html" tabindex="-1" aria-hidden="true">
+      <img src="../assets/images/humanoid-robot-sm.webp" alt="机器人与自动化配图" width="800" height="534" loading="lazy" decoding="async">
+    </a>
+    <div class="card__body">
+      <div class="card__meta">
+        
+        <span class="card__type">趋势专题</span>
+        <span class="card__dot" aria-hidden="true">·</span>
+        <span>4 分钟阅读</span>
+      </div>
+      <h3 class="card__title"><a href="../articles/humanoid-robots-home-distance.html">人形机器人距离普通家庭还有多远</a></h3>
+      <p class="card__dek">人形机器人吸引着最多的关注和资本，但走进普通家庭要同时跨过成本、可靠性、安全与真实需求四道门槛。</p>
+    </div>
+  </article><article class="card">
+    <a class="card__media" href="../articles/robotics-revolution-real-world.html" tabindex="-1" aria-hidden="true">
+      <img src="../assets/images/robot-arm-sm.webp" alt="机器人与自动化配图" width="800" height="534" loading="lazy" decoding="async">
+    </a>
+    <div class="card__body">
+      <div class="card__meta">
+        
+        <span class="card__type">深度研究</span>
+        <span class="card__dot" aria-hidden="true">·</span>
+        <span>5 分钟阅读</span>
+      </div>
+      <h3 class="card__title"><a href="../articles/robotics-revolution-real-world.html">机器人革命：机器如何进入真实世界</a></h3>
+      <p class="card__dek">机器人从工厂围栏里走出来，靠的不只是更强的机械，而是感知、决策与成本的共同变化。真实世界既是最大的市场，也是最严苛的测试场。</p>
+    </div>
+  </article><article class="card">
+    <a class="card__media" href="../articles/robot-commercialization-challenges.html" tabindex="-1" aria-hidden="true">
+      <img src="../assets/images/robot-arm-sm.webp" alt="机器人与自动化配图" width="800" height="534" loading="lazy" decoding="async">
+    </a>
+    <div class="card__body">
+      <div class="card__meta">
+        
+        <span class="card__type">产业研究</span>
+        <span class="card__dot" aria-hidden="true">·</span>
+        <span>4 分钟阅读</span>
+      </div>
+      <h3 class="card__title"><a href="../articles/robot-commercialization-challenges.html">机器人商业化最大的难题是什么</a></h3>
+      <p class="card__dek">机器人公司最容易在演示中成功，在交付中失败。真正决定生死的，是可靠性、单位经济模型和售后服务。</p>
+    </div>
+  </article></div>
+      </div>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="未来视界 Future Horizons 首页">
+    <span class="brand__mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" width="40" height="40"><rect width="44" height="44" rx="10" fill="#142638"/><circle cx="22" cy="27" r="9" fill="#D98B56"/><path d="M5 28h34v7H5z" fill="#142638"/><path d="M9 27h26" stroke="#F7F8F6" stroke-width="2.4" stroke-linecap="round"/><path d="M13 20c2.5-4 5.5-6 9-6s6.5 2 9 6" fill="none" stroke="#3F83A8" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand__text"><span class="brand__zh">未来视界</span><span class="brand__en">FUTURE HORIZONS</span></span>
+  </a>
+        <p class="footer-slogan">看见变化，理解未来，发现新机会。</p>
+        <p class="footer-en">Understand Change. Explore Tomorrow. Discover Opportunities.</p>
+        <p class="footer-desc">面向普通人的未来趋势研究平台：从科技革命到产业变迁，从未来职业到社会发展，帮助你理解正在改变世界的力量。</p>
+      </div>
+      <nav class="footer-col" aria-label="九大栏目">
+        <h2>九大栏目</h2>
+        <ul><li><a href="../artificial-intelligence/index.html">人工智能与智能革命</a></li><li><a href="../robotics-automation/index.html">机器人与自动化</a></li><li><a href="../biotechnology-health/index.html">生物科技与未来健康</a></li><li><a href="../energy-climate-materials/index.html">能源、气候与未来材料</a></li><li><a href="../space-mobility/index.html">空间科技与未来交通</a></li><li><a href="../industry-transformation/index.html">产业变迁与未来经济</a></li><li><a href="../future-work-education/index.html">未来工作与教育</a></li><li><a href="../future-society/index.html">未来社会与人类生活</a></li><li><a href="../future-opportunities/index.html">未来机会与趋势研究</a></li></ul>
+      </nav>
+      <nav class="footer-col" aria-label="探索本站">
+        <h2>探索</h2>
+        <ul><li><a href="../trends/index.html">趋势专题</a></li><li><a href="../articles/index.html">全部文章</a></li><li><a href="../research/index.html">研究资料中心</a></li><li><a href="../toolkit/index.html">未来趋势工具箱</a></li><li><a href="../sources/index.html">信息来源说明</a></li><li><a href="../about/index.html">关于本站</a></li></ul>
+      </nav>
+      <div class="footer-col footer-note">
+        <h2>阅读说明</h2>
+        <p>本站文章为原创研究性内容，力求区分已发生的事实、合理推断与未来情景。预测存在不确定性，不构成投资、医疗或法律建议。</p>
+        <p>图片来自 Pexels，采用 Pexels License；详见 <a href="../sources/index.html">信息来源说明</a>。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>© 2026 未来视界 Future Horizons · 看见变化，理解未来，发现新机会。</p>
+        <p>静态站点 · 无跟踪 · 无广告</p>
+      </div>
+    </div>
+  </footer>
+<div class="search-overlay" id="search-overlay" hidden>
+    <div class="search-overlay__backdrop" data-search-close></div>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+      <div class="search-panel__head">
+        <h2 id="search-title">搜索全站</h2>
+        <button class="icon-btn" type="button" data-search-close aria-label="关闭搜索"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <form class="search-form" role="search" data-search-form>
+        <label class="sr-only" for="search-input">输入关键词搜索文章、栏目与工具</label>
+        <span class="search-form__icon"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span>
+        <input id="search-input" type="search" name="q" placeholder="搜索趋势、技术、行业或文章标题…" autocomplete="off">
+        <button class="btn btn--primary btn--sm" type="submit">搜索</button>
+      </form>
+      <p class="search-hint">例如：AI Agent、人形机器人、储能、老龄化、趋势评估</p>
+      <div class="search-suggest" data-search-suggest>
+        <span>热门搜索：</span>
+        <button type="button" data-search-term="AI">AI</button>
+        <button type="button" data-search-term="机器人">机器人</button>
+        <button type="button" data-search-term="储能">储能</button>
+        <button type="button" data-search-term="老龄化">老龄化</button>
+        <button type="button" data-search-term="趋势">趋势</button>
+      </div>
+      <div class="search-results" data-search-results aria-live="polite"></div>
+    </div>
+  </div>
+<button class="to-top" type="button" data-to-top aria-label="返回页面顶部" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="../assets/js/app.js" defer></script>
+
+</body>
+</html>

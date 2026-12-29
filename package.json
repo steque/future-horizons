@@ -1,0 +1,20 @@
+{
+  "name": "future-horizons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "未来视界 Future Horizons — 面向普通人的未来趋势研究静态网站",
+  "type": "module",
+  "scripts": {
+    "svg": "node scripts/gen_svgs.mjs",
+    "build": "node scripts/gen_svgs.mjs && node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "serve": "python -m http.server 8000",
+    "test:site": "node tests/e2e-site.cjs",
+    "test:tools": "node tests/e2e-tools.cjs",
+    "test": "node tests/e2e-site.cjs && node tests/e2e-tools.cjs",
+    "screenshots": "node tests/screenshots.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

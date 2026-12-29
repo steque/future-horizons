@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steque.github.io/future-horizons/sitemap.xml

@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Temporary working files
+.tmp-images/
+.tmp-svg-check/
+.tmp-*/
+tests/_out.txt
+tests/_check.txt
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
